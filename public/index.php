@@ -18,17 +18,7 @@
 </head>
 
 <body>
-    <header>
-        <h1>Name</h1>
-        <div class="container">
-            <nav class="navbar navbar-light">
-                <ul class="nav nav-pills">
-                    <li class="nav-item"><a href="/">Startseite</a></li>
-                    <li class="nav-item"><a href="?location=kurse">Kurse</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+    <?php /* your code here ... */ ?>
     <main>
 
 
@@ -41,9 +31,7 @@
             <a>Öffnungszeiten</a>
         </aside>
     </main>
-    <footer>
-        Copyright &copy; Hochschulsport
-    </footer>
+    <?php /* your code here ... */ ?>
 </body>
 
 </html>
