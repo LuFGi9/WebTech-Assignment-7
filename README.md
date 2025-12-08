@@ -2,7 +2,7 @@
 
 Please consult the PDF file for the task description. 
 
-# Hilfen zu Apache und Docker (nur bei lokaler Entwicklungsumgebung)
+## Hilfen zu Apache und Docker (nur bei lokaler Entwicklungsumgebung)
 PHP benötigt einen Web-Server zur Ausführung - in diesem Beispiel nutzen wir Apache, welcher innerhalb eines Docker Containers ausgeführt wird.
 
 Um den Web-Server zu starten, muss folgender Befehl verwendet werden: `docker compose up`.
