@@ -3,7 +3,7 @@
         <form action="/?location=kurse&action=create" method="POST">
             <div class="form-group">
                 <label for="coursename">Kursname</label>
-                <input type="text" class="form-control" id="coursename" placeholder="Enter email" name="name">
+                <input type="text" class="form-control" id="coursename" placeholder="Kursname" name="name">
             </div>
             <div class="form-group">
                 <label for="exampleInputPassword1">Kursbeschreibung</label>
@@ -11,7 +11,7 @@
             </div>
             <div class="form-group">
                 <label for="password">Passwort</label>
-                <input type="password" class="form-control" id="password" placeholder="Password" name="pw">
+                <input type="password" class="form-control" id="password" placeholder="Passwort" name="pw">
             </div>
             <button type="submit" id="create" class="btn btn-primary">Anlegen</button>
         </form>
