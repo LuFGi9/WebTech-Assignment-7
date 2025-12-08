@@ -1,6 +1,6 @@
 <article>
     <section>
-        <form action="/?location=kurse&action=create" method="POST">
+        <form action="/?location=kurse&action=create" method="post">
             <div class="form-group">
                 <label for="coursename">Kursname</label>
                 <input type="text" class="form-control" id="coursename" placeholder="Kursname" name="name">

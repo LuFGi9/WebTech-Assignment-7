@@ -14,7 +14,7 @@
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowfullscreen="" width="500" height="400"></iframe>
         </div>
-        <form action="/" method="GET">
+        <form action="/" method="get">
             <label for="video-link">Video-Link:</label>
             <input id="video-link" type="text" name="video">
             <button class="btn btn-primary" type="submit">Abspielen</button>
